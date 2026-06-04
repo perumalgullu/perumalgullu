@@ -1,16 +1,62 @@
-## Hi there 👋
+# Hi, I'm S. Perumal 👋
 
-<!--
-**perumalgullu/perumalgullu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MSc Computer Science Graduate
 
-Here are some ideas to get you started:
+💻 Full-Stack Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🤖 AI & Machine Learning Developer
+
+📍 Chennai, Tamil Nadu, India
+
+---
+
+## About Me
+
+Passionate software developer with experience in AI, Machine Learning, Computer Vision, Flutter, ReactJS and Full-Stack Development.
+
+---
+
+## Skills
+
+- Python
+- Flutter
+- ReactJS
+- OpenCV
+- DeepFace
+- MySQL
+- Firebase
+- HTML
+- CSS
+- JavaScript
+- PHP
+
+---
+
+## Featured Projects
+
+### AI Smart Attendance System
+Real-time facial recognition attendance system using Python, OpenCV and DeepFace.
+
+### E-Waste Management System
+Full-stack web platform for e-waste collection and management.
+
+### AI Resume Builder
+Flutter application for AI-assisted resume creation.
+
+### Portfolio Website
+Personal developer portfolio built with ReactJS.
+
+---
+
+## Connect With Me
+
+📧 Email: perumalgullu05@gmail.com
+
+🔗 LinkedIn:
+https://linkedin.com/in/perumal-gullu-089992372
+
+🌐 Portfolio:
+https://perumalgullu.github.io/portfolio-2/
+
+💻 GitHub:
+https://github.com/PerumalGullu
